@@ -27,4 +27,4 @@ O exemplo usa valores fictícios de taxa e frete. Preço mínimo estimado: R$ 27
 
 ## Validação
 
-Cinco cenários de cálculo e validação foram verificados no ambiente JavaScript de preparação. A execução da suíte Node.js no computador do usuário ainda não foi confirmada.
+Cinco testes passaram com Node.js. O exemplo do terminal também foi executado e retornou R$ 279,67.
