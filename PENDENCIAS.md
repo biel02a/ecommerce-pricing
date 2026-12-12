@@ -1,6 +1,5 @@
-# Pendências — Precificação para E-commerce
+# Status do projeto
 
-- [ ] Calculadora ou planilha sem dados privados, fórmulas e exemplos fictícios.
-- [ ] Confirmar autoria e autorização para publicar.
-- [ ] Revisar dados, credenciais e licença.
-- [ ] Validar execução e exemplos antes de declarar o projeto concluído.
+A calculadora e o exemplo do README foram conferidos. Cinco testes passaram em Node.js. Os exemplos usam números fictícios; não há tabela de tarifas oficial nem integração com marketplaces.
+
+Para evoluir: incluir testes com juros, devoluções e combinações de custos recorrentes.
