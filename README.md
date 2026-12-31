@@ -17,7 +17,26 @@ node src/cli.js 145 20 0 0 16 25
 node --test
 ```
 
-O exemplo usa valores fictícios de taxa e frete. Preço mínimo estimado: R$ 279,67.
+Os seis números seguem esta ordem:
+
+| Posição | Valor | No exemplo |
+| ---: | --- | ---: |
+| 1 | Custo de aquisição, em reais | 145 |
+| 2 | Frete, em reais | 20 |
+| 3 | Tarifa fixa, em reais | 0 |
+| 4 | Publicidade, em reais | 0 |
+| 5 | Taxa sobre a venda, em % | 16 |
+| 6 | Margem desejada, em % | 25 |
+
+Use ponto nos valores decimais, como `19.90`. Resultado do exemplo, com valores fictícios:
+
+```text
+Preço mínimo: R$ 279.67
+Lucro estimado: R$ 69.92
+Margem estimada: 25.00%
+```
+
+A taxa e a margem somadas precisam ficar abaixo de 100%.
 
 ## Estrutura
 
